@@ -1,0 +1,12 @@
+[org/gnome/desktop/app-folders/folders/Development]
+name='Development'
+
+[org/gnome/desktop/app-folders/folders/Games]
+name='Games'
+categories=['Game']
+
+[org/gnome/desktop/app-folders/folders/Production]
+name='Production'
+
+[org/gnome/desktop/app-folders/folders/System]
+name='System'
