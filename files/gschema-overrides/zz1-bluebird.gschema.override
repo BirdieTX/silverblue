@@ -84,6 +84,7 @@ opacity=230
 
 [org.gnome.shell.extensions.dash-to-dock]
 dash-max-icon-size=56
+disable-overview-on-startup=true
 hot-keys=false
 
 [org.gnome.shell.extensions.just-perfection]
