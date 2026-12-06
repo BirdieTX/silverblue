@@ -16,8 +16,6 @@ modules:
   # Enables ublue packages, terra and negativo17
   - type: dnf
     repos:
-      copr:
-        - ublue-os/packages
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
         - https://negativo17.org/repos/fedora-multimedia.repo
@@ -72,7 +70,6 @@ modules:
         - fastfetch
         - fish
         - ghostty
-        - gnome-rounded-blur
         - gnome-shell-extension-blur-my-shell
         - gnome-shell-extension-appindicator
         - gnome-shell-extension-caffeine
@@ -166,9 +163,6 @@ modules:
         - terra-mesa
         - updates
         - updates-archive
-      copr:
-        disable:
-          - ublue-os/packages
 
   - type: default-flatpaks
     configurations:
