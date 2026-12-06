@@ -8,7 +8,6 @@ set -oue pipefail
 
 # Set repository names
 dnf5 config-manager setopt \
-  copr:copr.fedorainfracloud.org:ublue-os:packages.name='Ublue Packages' \
   copr:copr.fedorainfracloud.org:ublue-os:staging.name='Ublue Staging' \
   fedora.name='Fedora Core' \
   fedora-cisco-openh264.name='Cisco OpenH264' \
@@ -35,8 +34,7 @@ dnf5 config-manager setopt \
 
 # Priority levels
 dnf5 config-manager setopt \
-    copr:copr.fedorainfracloud.org:ublue-os:packages.priority=109 \
-    copr:copr.fedorainfracloud.org:ublue-os:staging.priority=108 \
+    copr:copr.fedorainfracloud.org:ublue-os:staging.priority=109 \
     fedora.priority=99 \
     fedora-cisco-openh264.priority=97 \
     fedora-cisco-openh264-debuginfo.priority=97 \

@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Runs the weekly background upgrade for bluebird-auto-update.service.
+# When the upgrade stages a NEW deployment, logged-in users get a desktop notification.
+set -euo pipefail
+
+staged_checksum() {
+    rpm-ostree status --json \
+        | jq -r '[.deployments[] | select(.staged == true) | .checksum][0] // empty'
+}
+
+before="$(staged_checksum)"
+/usr/bin/bootc upgrade --quiet
+after="$(staged_checksum)"
+
+# Notify only when the upgrade staged something new. A deployment that was already staged
+# last week (user did not restart) does not cause a second notification.
+if [[ -n "$after" && "$after" != "$before" ]]; then
+    /usr/libexec/bluebird-update-notify || true
+fi

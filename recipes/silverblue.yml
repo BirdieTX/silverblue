@@ -37,7 +37,7 @@ modules:
 
   - type: os-release
     properties:
-      PRETTY_NAME: "Fedora Linux 44 (Silverblue)"
+      PRETTY_NAME: "Fedora Linux 45 (Silverblue)"
       VERSION_CODENAME: "Bluebird"
 
   - type: script
