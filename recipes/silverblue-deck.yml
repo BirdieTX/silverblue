@@ -3,7 +3,7 @@
 name: silverblue-deck
 description: Deck and HTPC image for BirdieTX.
 base-image: ghcr.io/birdietx/base
-image-version: br-test-45
+image-version: latest
 
 modules:
 
@@ -158,7 +158,7 @@ modules:
 
   - type: os-release
     properties:
-      PRETTY_NAME: "Fedora Linux 44 (Silverblue)"
+      PRETTY_NAME: "Fedora Linux 45 (Silverblue)"
       VERSION_CODENAME: "Bluebird Deck"
 
   - type: script
