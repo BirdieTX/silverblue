@@ -1,12 +1,21 @@
+[org/gnome/desktop/app-folders]
+folder-children=['Development', 'Games', 'Office', 'Production', 'System']
+
 [org/gnome/desktop/app-folders/folders/Development]
 name='Development'
+categories=['Development']
 
 [org/gnome/desktop/app-folders/folders/Games]
 name='Games'
-categories=['Game']
+categories=['Game', 'Games']
+
+[org/gnome/desktop/app-folders/folders/Office]
+name='Office'
+categories=['Office']
 
 [org/gnome/desktop/app-folders/folders/Production]
 name='Production'
 
 [org/gnome/desktop/app-folders/folders/System]
 name='System'
+categories=['System']

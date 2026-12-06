@@ -144,6 +144,7 @@ modules:
   - type: script
     scripts:
       - gshell.sh
+      - app-folder.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"

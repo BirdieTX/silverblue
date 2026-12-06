@@ -254,7 +254,7 @@ class LogoMenuMenuButton extends PanelMenu.Button {
     	const iconShadow = this._settings.get_boolean('hide-icon-shadow');
     	
         if(!iconShadow){
-            this.icon.add_style_class_name('system-status-icon'); 
+            this.icon.add_style_class_name('system-status-icon');
         } else {
             this.icon.remove_style_class_name('system-status-icon');
         }
