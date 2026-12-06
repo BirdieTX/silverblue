@@ -3,6 +3,7 @@
 set -euo pipefail
 
 # Pretty much all of this has been ripped from Bazzite. Shout out to them for doing the hard work.
+# https://github.com/ublue-os/bazzite
 
 # Make gamescope session executable
 chmod +x /usr/share/gamescope-session-plus/gamescope-session-plus

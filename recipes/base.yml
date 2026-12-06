@@ -3,7 +3,7 @@
 name: base
 description: Base image used for BirdieTX Silverblue images.
 base-image: ghcr.io/blue-build/base-images/fedora-silverblue
-image-version: 44
+image-version: 45
 
 modules:
 
@@ -63,7 +63,6 @@ modules:
   - type: dnf
     install:
       packages:
-        - alacritty
         - bat
         - bibata-cursor-theme
         - btop
@@ -72,6 +71,7 @@ modules:
         - eza
         - fastfetch
         - fish
+        - ghostty
         - gnome-rounded-blur
         - gnome-shell-extension-blur-my-shell
         - gnome-shell-extension-appindicator
