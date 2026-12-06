@@ -1,5 +1,5 @@
 background = #222226
 background-opacity = 0.7
 command = /bin/zsh
-window-height = 25
+window-height = 28
 window-width = 90
