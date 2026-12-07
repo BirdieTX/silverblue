@@ -91,6 +91,7 @@ hot-keys=false
 animation=5
 max-displayed-search-results=40
 panel-in-overview=true
+startup-status=0
 workspace=true
 workspace-switcher-should-show=true
 
