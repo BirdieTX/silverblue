@@ -1,4 +1,5 @@
-[org/gnome/shell/extensions/ding]
+[org/gnome/shell/extensions/gtk4-ding]
+show-drop-place=false
 show-home=false
 show-trash=false
 show-volumes=false
