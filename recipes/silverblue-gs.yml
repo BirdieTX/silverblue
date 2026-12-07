@@ -3,7 +3,7 @@
 name: silverblue-gs
 description: Silverblue image for BirdieTX with native steam package and runtimes.
 base-image: ghcr.io/birdietx/silverblue
-image-version: br-test-45
+image-version: latest
 
 modules:
 
