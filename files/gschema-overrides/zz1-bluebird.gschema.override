@@ -84,7 +84,6 @@ opacity=230
 
 [org.gnome.shell.extensions.dash-to-dock]
 dash-max-icon-size=56
-disable-overview-on-startup=true
 hot-keys=false
 
 [org.gnome.shell.extensions.gtk4-ding]
@@ -97,7 +96,6 @@ show-volumes=false
 animation=5
 max-displayed-search-results=40
 panel-in-overview=true
-startup-status=0
 workspace=true
 workspace-switcher-should-show=true
 
