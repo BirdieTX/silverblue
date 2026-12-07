@@ -113,6 +113,7 @@ modules:
   - type: gnome-extensions
     install:
       - Alphabetical App Grid
+      - Gtk4 Desktop Icons NG (DING)
       - Keep pinned apps in AppGrid
       - Tiling Assistant
 

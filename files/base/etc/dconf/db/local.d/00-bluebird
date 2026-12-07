@@ -1,7 +1,2 @@
-[org/gnome/shell/extensions/ding]
-show-home=false
-show-trash=false
-show-volumes=false
-
 [org/x/apps/portal]
 color-scheme='prefer-dark'
