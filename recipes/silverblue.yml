@@ -3,7 +3,7 @@
 name: silverblue
 description: Silverblue image for BirdieTX Silverblue.
 base-image: ghcr.io/birdietx/base
-image-version: latest
+image-version: br-test-45
 
 modules:
 
