@@ -3,8 +3,15 @@ set -euo pipefail
 
 # Hides desktop entries from the app grid. Add more file names to this list if needed.
 APPS=(
-    kvantummanager.desktop
     Alacritty.desktop
+    btop.desktop
+    htop.desktop
+    kvantummanager.desktop
+    nvtop.desktop
+    org.gnome.Extensions.desktop
+    qt5ct.desktop
+    qt6ct.desktop
+    yazi.desktop
 )
 
 for app in "${APPS[@]}"; do
