@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# ExecCondition for bluebird-auto-update.service on the deck image.
+#   Exit 0: no Game Mode session runs. The background update can continue.
+#   Exit 1: a Game Mode session runs. systemd skips the update. This is not a failure.
+#           The timer checks again one hour later.
+# In Game Mode, use Settings > System > Check For Updates (/usr/libexec/ogc/os-update).
+
+in_game_mode() {
+    local user
+
+    # 1. Each logged-in user's systemd manager: is gamescope-session-plus@<session>.service active?
+    while read -r _ user _; do
+        [[ -n "$user" ]] || continue
+        if systemctl --user --machine="${user}@.host" list-units --state=active \
+            --no-legend --plain 'gamescope-session-plus@*' 2>/dev/null | grep -q .; then
+            return 0
+        fi
+    done < <(loginctl list-users --no-legend 2>/dev/null)
+
+    # 2. Fallback: the session script runs. The pattern must be at the start of the command line,
+    #    so a command like "cat /usr/share/gamescope-session-plus/..." does not match.
+    pgrep -f '^([^ ]*/)?(ba)?sh /usr/share/gamescope-session-plus/gamescope-session-plus( |$)' >/dev/null
+}
+
+if in_game_mode; then
+    echo "A Game Mode session is active. The background update is skipped."
+    exit 1
+fi
+exit 0
