@@ -152,6 +152,7 @@ modules:
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"
+      - "semodule --noreload -i /usr/share/selinux/packages/bluebird/bluebird-bootc-dontaudit.cil"
 
   # This keeps end users from layering packages which breaks automated updates. Package layering is
   # still possible, but this forces the end user to enable the repositories needed to do it. Package

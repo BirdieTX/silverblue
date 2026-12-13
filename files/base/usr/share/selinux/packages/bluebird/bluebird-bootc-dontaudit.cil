@@ -1,0 +1,1 @@
+(dontaudit unconfined_service_t self (capability2 (mac_admin)))
