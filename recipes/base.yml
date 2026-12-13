@@ -148,13 +148,10 @@ modules:
     scripts:
       - gshell.sh
       - app-folder.sh
+      - nodisplay.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"
-      - "sed -i '/^NoDisplay=/d' /usr/share/applications/kvantummanager.desktop"
-      - "sed -i '/^\[Desktop Entry\]/a NoDisplay=true' /usr/share/applications/kvantummanager.desktop"
-      - "sed -i '/^NoDisplay=/d' /usr/share/applications/Alacritty.desktop"
-      - "sed -i '/^\[Desktop Entry\]/a NoDisplay=true' /usr/share/applications/Alacritty.desktop"
 
   # This keeps end users from layering packages which breaks automated updates. Package layering is
   # still possible, but this forces the end user to enable the repositories needed to do it. Package
