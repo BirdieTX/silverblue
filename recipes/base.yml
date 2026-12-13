@@ -61,6 +61,7 @@ modules:
   - type: dnf
     install:
       packages:
+        - alacritty
         - bat
         - bibata-cursor-theme
         - btop
@@ -78,6 +79,7 @@ modules:
         - gnome-shell-extension-just-perfection
         - HandBrake-cli
         - kf6-kirigami-addons
+        - kvantum
 
   # 671 MiB
   - type: dnf
@@ -85,7 +87,8 @@ modules:
       packages:
         - mc
         - papirus-icon-theme
-        - plasma-breeze
+        - plasma-breeze-qt5
+        - plasma-breeze-qt6
         - qt5ct
         - qt6ct
         - rar
@@ -145,9 +148,11 @@ modules:
     scripts:
       - gshell.sh
       - app-folder.sh
+      - nodisplay.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"
+      - "semodule --noreload -i /usr/share/selinux/packages/bluebird/bluebird-bootc-dontaudit.cil"
 
   # This keeps end users from layering packages which breaks automated updates. Package layering is
   # still possible, but this forces the end user to enable the repositories needed to do it. Package
