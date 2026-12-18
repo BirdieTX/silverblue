@@ -1,4 +1,6 @@
 Alacritty
+app.drey.Blurble
+app.drey.MultiplicationPuzzle
 Audacity
 btrfs-assistant
 codium
@@ -21,9 +23,16 @@ gnome-tweaks
 io.github.antimicrox.antimicrox
 io.github.fizzyizzy05.binary
 io.github.idevecore.Valuta
+io.github.josephmawa.Egghead
+io.github.nokse22.trivia-quiz
+io.github.nokse22.ultimate-tic-tac-toe
 io.github.plrigaux.sysd-manager
 io.github.realmazharhussain.GdmSettings
+io.github.swordpuffin.hunt
+io.github.tfuxu.floodit
+io.github.tobagin.Draughts
 io.github.wartybix.Constrict
+io.gitlab.cyberphantom52.sudoku_solver
 io.missioncenter.MissionCenter
 jetbrains-clion
 jetbrains-datagrip
@@ -44,6 +53,8 @@ jetbrains-webstorm
 kvantummanager
 localsend
 me.proton.Pass
+net.krafting.HexColordle
+net.krafting.SemantiK
 no.bragefuglseth.Keypunch
 org.fedoraproject.MediaWriter
 org.freedesktop.Bustle
@@ -61,6 +72,8 @@ org.gnome.Extensions
 org.gnome.Firmware
 org.gnome.font-viewer
 org.gnome.GHex
+org.gnome.gitlab.bazylevnik0.Convolution
+org.gnome.gitlab.wwarner.Solitaire
 org.gnome.Logs
 org.gnome.Mahjongg
 org.gnome.Mines
@@ -68,10 +81,15 @@ org.gnome.Nautilus
 org.gnome.Nibbles
 org.gnome.Polari
 org.gnome.Ptyxis
+org.gnome.Quadrapassel
+net.krafting.HexColordle
+net.krafting.PedantiK
+net.krafting.SemantiK
 org.gnome.Settings
 org.gnome.Shell.Extensions
 org.gnome.Software
 org.gnome.Sudoku
+org.gnome.SwellFoop
 org.gnome.SystemMonitor
 org.gnome.TextEditor
 org.gnome.Tour
@@ -88,6 +106,8 @@ org.kde.okteta
 org.openrgb.OpenRGB
 org.pulseaudio.pavucontrol
 org.qbittorrent.qBittorrent
+org.tabos.twofun
+page.codeberg.petsoi.words
 page.tesk.Refine
 proton.vpn.app.gtk
 qt5ct
