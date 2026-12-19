@@ -90,8 +90,6 @@ modules:
         - mc
         - missioncenter
         - papirus-icon-theme
-        - plasma-breeze-qt5
-        - plasma-breeze-qt6
         - qt5ct
         - qt6ct
         - rar
