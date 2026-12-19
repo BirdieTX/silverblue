@@ -1,6 +1,8 @@
 [Desktop Entry]
-Name=Check for Updates
+Name=Check For Updates
+Comment=Check for and install system updates
 Type=Application
 Icon=system-software-update
 Terminal=false
-Exec=ghostty -e /usr/bin/bluebird-update.sh
+Exec=/usr/bin/bluebird-updater
+Categories=System;
