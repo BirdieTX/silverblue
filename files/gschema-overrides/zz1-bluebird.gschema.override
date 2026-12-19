@@ -48,6 +48,9 @@ edge-tiling=false
 [org.gnome.mutter.keybindings]
 switch-monitor=['XF86Display']
 
+[org.gnome.settings-daemon.plugins.housekeeping]
+donation-reminder-enabled=false
+
 [org.gnome.shell]
 always-show-log-out=true
 disable-extension-version-validation=true
