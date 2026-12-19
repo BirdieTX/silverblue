@@ -59,7 +59,7 @@ modules:
   # size if some package dependencies are already installed in an earlier layer. Installation sizes
   # can vary between updates, so these should be checked and changed frequently if needed.
 
-  # 799 MiB
+  # 831 MiB
   - type: dnf
     install:
       packages:
@@ -83,7 +83,7 @@ modules:
         - kf6-kirigami-addons
         - kvantum
 
-  # 671 MiB
+  # 526 MiB
   - type: dnf
     install:
       packages:
