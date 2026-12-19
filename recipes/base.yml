@@ -42,7 +42,9 @@ modules:
         - gnome-shell-extension-launch-new-instance
         - gnome-shell-extension-places-menu
         - gnome-shell-extension-window-list
+        - gnome-system-monitor
         - nano-default-editor
+        - ptyxis
 
   # Sets priority levels for dnf repos
   - type: script
@@ -86,6 +88,7 @@ modules:
     install:
       packages:
         - mc
+        - missioncenter
         - papirus-icon-theme
         - plasma-breeze-qt5
         - plasma-breeze-qt6
@@ -98,6 +101,7 @@ modules:
         - steam-devices
         - terminus-fonts-console
         - vim-default-editor
+        - xdg-terminal-exec
         - yazi
         - yt-dlp
         - zsh
@@ -177,7 +181,6 @@ modules:
         install:
           - com.brave.Browser
           - com.github.tchx84.Flatseal
-          - com.mattjakeman.ExtensionManager
           - org.gnome.baobab
           - org.gnome.Calculator
           - org.gnome.Calendar

@@ -90,7 +90,6 @@ class LogoMenuMenuButton extends PanelMenu.Button {
 
         this._addItem(new MenuItem(_('  System Monitor'), () => this._openSystemMonitor()));
         this._addItem(new MenuItem(_('  Terminal'), () => this._openTerminal()));
-        this._addItem(new MenuItem(_('󰩦  Extensions'), () => this._openExtensionsApp()));
 
         if (showForceQuit) {
             this._addItem(new PopupMenu.PopupSeparatorMenuItem());
@@ -188,23 +187,6 @@ class LogoMenuMenuButton extends PanelMenu.Button {
 
     _openSystemMonitor() {
         Util.trySpawnCommandLine(this._settings.get_string('menu-button-system-monitor'));
-    }
-
-    _openExtensionsApp() {
-        const appSys = Shell.AppSystem.get_default();
-        const extensionManagerChoice = this._settings.get_string('menu-button-extensions-app');
-        const extensionApp = appSys.lookup_app(extensionManagerChoice);
-        if (extensionApp) {
-            try {
-                extensionApp.launch(
-                    0,
-                    -1,
-                    Shell.AppLaunchGpu.APP_PREF
-                );
-            } catch (e) {
-                log(e);
-            }
-        }
     }
 
     setIconImage() {
