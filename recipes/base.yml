@@ -70,6 +70,8 @@ modules:
         - alacritty
         - bat
         - bibata-cursor-theme
+        - bootc-updater
+        - bootc-updater-qt
         - btop
         - cargo
         - cmatrix
