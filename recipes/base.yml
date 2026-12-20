@@ -15,7 +15,11 @@ modules:
 
   # Enables ublue packages, terra and negativo17
   - type: dnf
+
     repos:
+      copr:
+        enable:
+          - birdietx/image-updater
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
         - https://negativo17.org/repos/fedora-multimedia.repo
@@ -80,6 +84,10 @@ modules:
         - gnome-shell-extension-gsconnect
         - gnome-shell-extension-just-perfection
         - HandBrake-cli
+        - image-updater
+        - image-updater-qt
+        - bootc-updater
+        - bootc-updater-qt
         - kf6-kirigami-addons
         - kvantum
 
