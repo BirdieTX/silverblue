@@ -86,8 +86,6 @@ modules:
         - HandBrake-cli
         - image-updater
         - image-updater-qt
-        - bootc-updater
-        - bootc-updater-qt
         - kf6-kirigami-addons
         - kvantum
 
