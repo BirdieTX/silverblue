@@ -15,7 +15,11 @@ modules:
 
   # Enables ublue packages, terra and negativo17
   - type: dnf
+
     repos:
+      copr:
+        enable:
+          - birdietx/image-updater
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
         - https://negativo17.org/repos/fedora-multimedia.repo
@@ -80,6 +84,7 @@ modules:
         - gnome-shell-extension-gsconnect
         - gnome-shell-extension-just-perfection
         - HandBrake-cli
+        - image-updater
         - kf6-kirigami-addons
         - kvantum
 
@@ -152,7 +157,6 @@ modules:
       - gshell.sh
       - app-folder.sh
       - nodisplay.sh
-      - bluebird-updater.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"
@@ -173,6 +177,9 @@ modules:
         - terra-mesa
         - updates
         - updates-archive
+      copr:
+        disable:
+          - birdietx/image-updater
 
   - type: default-flatpaks
     configurations:
