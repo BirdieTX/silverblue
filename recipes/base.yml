@@ -71,7 +71,6 @@ modules:
         - bat
         - bibata-cursor-theme
         - bootc-updater
-        - bootc-updater-qt
         - btop
         - cargo
         - cmatrix
@@ -87,7 +86,6 @@ modules:
         - gnome-shell-extension-just-perfection
         - HandBrake-cli
         - image-updater
-        - image-updater-qt
         - kf6-kirigami-addons
         - kvantum
 
