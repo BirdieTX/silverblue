@@ -93,6 +93,7 @@ modules:
         - qt5ct
         - qt6ct
         - rar
+        - rust-src
         - setroubleshoot
         - signal-cli
         - starship
