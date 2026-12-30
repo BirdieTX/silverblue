@@ -67,15 +67,11 @@ modules:
   - type: dnf
     install:
       packages:
-        - alacritty
         - bat
         - bibata-cursor-theme
         - btop
-        - cargo
-        - cmatrix
         - eza
         - fastfetch
-        - fish
         - ghostty
         - gnome-shell-extension-blur-my-shell
         - gnome-shell-extension-appindicator
@@ -98,7 +94,6 @@ modules:
         - qt5ct
         - qt6ct
         - rar
-        - rust-src
         - setroubleshoot
         - signal-cli
         - starship
@@ -157,6 +152,11 @@ modules:
       - gshell.sh
       - app-folder.sh
       - nodisplay.sh
+      - caffeine.sh
+      - gsconnect.sh
+      - screen-edges.sh
+      - quick-settings-width.sh
+      - appgrid-folders.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"

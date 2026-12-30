@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The group and the name are the same as in 01-launchers.xml, so GNOME Settings puts the row in "Launchers" -->
+<KeyListEntries group="system" schema="io.github.birdietx.bluebird.launchers" name="Launchers">
+  <KeyListEntry name="launch-ghostty" description="Launch Ghostty"/>
+</KeyListEntries>

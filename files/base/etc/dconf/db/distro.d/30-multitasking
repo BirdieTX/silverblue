@@ -1,0 +1,5 @@
+[org/gnome/desktop/interface]
+enable-hot-corners=false
+
+[org/gnome/mutter]
+edge-tiling=false
