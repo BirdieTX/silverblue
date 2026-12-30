@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Changes the text that Caffeine shows, so that it looks like a system feature.
+# Changes the text that Caffeine shows
 DIR=${DIR:-/usr/share/gnome-shell/extensions/caffeine@patapon.info}
 
 replace() {
@@ -14,7 +14,7 @@ replace() {
     echo "Changed $old to $new"
 }
 
-# Quick settings label, timer menu heading and popups
+# Quick settings label
 replace extension.js "_('Caffeine')" "_('Disable Sleep')"
 replace extension.js "_('Caffeine Timer')" "_('Duration')"
 replace extension.js "_('Caffeine enabled')" "_('Automatic sleep has been disabled')"
