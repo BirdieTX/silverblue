@@ -3,7 +3,6 @@ set -euo pipefail
 
 # Hides desktop entries from the app grid. Add more file names to this list if needed.
 APPS=(
-    Alacritty.desktop
     btop.desktop
     htop.desktop
     kvantummanager.desktop

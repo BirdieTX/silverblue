@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="io.github.birdietx.bluebird.launchers" path="/io/github/birdietx/bluebird/launchers/">
+    <key name="launch-ghostty" type="as">
+      <default>['&lt;Super&gt;Return']</default>
+      <summary>Launch Ghostty</summary>
+    </key>
+  </schema>
+</schemalist>

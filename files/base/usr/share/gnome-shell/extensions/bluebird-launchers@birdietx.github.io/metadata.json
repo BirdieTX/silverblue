@@ -1,0 +1,8 @@
+{
+  "uuid": "bluebird-launchers@birdietx.github.io",
+  "name": "Bluebird Launchers",
+  "description": "Opens Ghostty with the shortcut from Settings > Keyboard > Launchers.",
+  "settings-schema": "io.github.birdietx.bluebird.launchers",
+  "shell-version": ["51"],
+  "url": "https://github.com/BirdieTX/silverblue"
+}

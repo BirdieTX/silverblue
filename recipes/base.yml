@@ -67,15 +67,11 @@ modules:
   - type: dnf
     install:
       packages:
-        - alacritty
         - bat
         - bibata-cursor-theme
         - btop
-        - cargo
-        - cmatrix
         - eza
         - fastfetch
-        - fish
         - ghostty
         - gnome-shell-extension-blur-my-shell
         - gnome-shell-extension-appindicator
@@ -98,7 +94,6 @@ modules:
         - qt5ct
         - qt6ct
         - rar
-        - rust-src
         - setroubleshoot
         - signal-cli
         - starship
