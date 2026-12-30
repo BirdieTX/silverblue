@@ -65,6 +65,7 @@ blur-menus=true
 blur-on-overview=true
 dynamic-opacity=false
 opacity=230
+style-dash-to-dock=0
 
 [org.gnome.shell.extensions.caffeine]
 screen-blank='always'
@@ -72,7 +73,6 @@ screen-blank='always'
 [org.gnome.shell.extensions.dash-to-dock]
 dash-max-icon-size=56
 hot-keys=false
-style-dash-to-dock=0
 
 [org.gnome.shell.keybindings]
 focus-active-notification=['<Shift><Super>n']
