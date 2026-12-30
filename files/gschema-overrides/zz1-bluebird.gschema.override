@@ -48,6 +48,18 @@ switch-monitor=['XF86Display']
 [org.gnome.settings-daemon.plugins.housekeeping]
 donation-reminder-enabled=false
 
+[org.gnome.settings-daemon.plugins.media-keys]
+calculator=['<Shift><Super>c']
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/']
+email=['<Shift><Super>m']
+home=['<Super>e']
+www=['<Super>b']
+
+[org.gnome.settings-daemon.plugins.media-keys.custom-keybindings.custom0]
+binding=<Super>Return
+command=ghostty
+name=Ghostty 
+
 [org.gnome.shell]
 always-show-log-out=true
 disable-extension-version-validation=true
