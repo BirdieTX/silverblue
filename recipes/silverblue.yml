@@ -30,10 +30,9 @@ modules:
 
   # This modifies files in /usr, like desktop files and gnome extensions. They are done after installation
   # of those packages so that these can override them.
-  - type: files
-    files:
-      - source: post-sb
-        destination: /
+  - type: script
+    scripts:
+      - logo-menu.sh
 
   - type: os-release
     properties:
