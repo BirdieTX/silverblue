@@ -15,7 +15,6 @@ modules:
 
   # Enables ublue packages, terra and negativo17
   - type: dnf
-
     repos:
       copr:
         enable:
