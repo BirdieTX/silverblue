@@ -149,7 +149,6 @@ modules:
   - type: script
     scripts:
       - gshell.sh
-      - app-folder.sh
       - nodisplay.sh
       - caffeine.sh
       - gsconnect.sh
