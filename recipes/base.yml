@@ -154,7 +154,7 @@ modules:
       - gsconnect.sh
       - screen-edges.sh
       - quick-settings-width.sh
-      - appgrid-folders.sha
+      - appgrid-folders.sh
     snippets:
       - "rm -f /usr/lib64/gnome-software/plugins-*/libgs_plugin_fedora-pkgdb-collections.so"
       - "plymouth-set-default-theme bgrt-mac-style"
